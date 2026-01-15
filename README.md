@@ -1,5 +1,7 @@
-## Hi there 👋
-
+## Can we talk about the political and economical state of the world right now? 😠
+* I'm a student studying in Ngee Ann Polytechnic 🏫
+* I am trying to pursue a career in a cybersecurity firm 🤓
+* My favourite animal are dogs 🌭
 <!--
 **AlstonChowNP/AlstonChowNP** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
